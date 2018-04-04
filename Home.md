@@ -12,7 +12,7 @@ The Palm version was created to run in the following Palm device models:
 * m130
 * Z1
 
-The m100 was a good device: mono-color, back-light, beep-sounds, but it has only 2MB memory to install your apps and data and you have to manage the batteries life to last all the contest that could more than 6 hours. I could swap the two AA batteries with new ones but its internal battery wasn't working anymore.
+The m100 was a good device: mono-color, back-light, beep-sounds, but it has only 2MB memory to install your apps and data and you have to manage the batteries life to last all the contest that could be more than 6 hours. I could swap the two AA batteries with new ones but its internal battery wasn't working anymore.
 >TODO - complete palm devices handling memories
 
 Original JVM/JDK used SuperWaba!
