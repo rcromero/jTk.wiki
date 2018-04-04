@@ -4,7 +4,7 @@
 
 A long time ago I've created an application for Palm using Java to help me with calculations during my hiking/trekking contests in Brazil - not sure how to translate it from Portuguese, so, let me give you some background how it was organized.
 
-My first contest was in December of 2000. A company "Enduro a pé" from Vitória promoted this event...
+My first contest was in December of 2000. A company called "Enduro a pé" from Vitória promoted this event...
 > TODO - complete the background.
 
 The Palm version was created to run in the following Palm device models:
