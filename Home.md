@@ -1,4 +1,4 @@
-# Welcome to the Java Trekking (jTk codename) wiki!
+# Welcome to the Java Trekking (jTk) wiki!
 
 ## A Little Background
 
