@@ -27,4 +27,4 @@ Now, I'm rewriting the code, from scratch, now using Oracle JDK 8.
 Version 0.1 with basic calculation features is ready to upload to a software configuration management (SCM) system, which I'm choosing now. I started to use SCM tools in 2000, and since than I've already worked with: PVCS VM, CVS, SVN, Visual Source Safe, TFS and ?reserved?. I have enough experience to work with different SCM or build/release tools.
 
 ### 2018/March Middle 
-Project was started.
+Project was started during my OCP Java 8 exam preparation. I've achieved the certification and after that I decided to continue to work in this code.
