@@ -58,6 +58,9 @@ Now, I'm rewriting the code, from scratch, now using Oracle JDK 8.
 
 ## Progress Diary
 
+### 2018/May 23
+Version 0.5 is ready featuring HTML interface using javascript, css and ajax interacting with REST service of Jersey/Moxy. It's time to review what will come next! 👍
+
 ### 2018/April 11
 Versions 0.2, 0.3 and 0.4 were released. I chose to use a Git in my local environment to get used to it and so far so good. A backlog list of features/enhancements was created. First operational version is already running, but only in my desktop for now with Swing interface and local file persistence. I've also upgrade all unit tests to use JUnit 5 (Jupiter's API).
 
