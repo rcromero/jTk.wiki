@@ -20,8 +20,8 @@ You score points when you are penalized - so everybody starts with zero points -
 > TODO - complete it 
 
 ### Common Roles and Tasks
-You are not allowed to carry/use GPS devices to track your traveled distance. To do this task, someone in your team needs to count his/her steps an calculate it.
--- there's another forbidden device witch I don't remember now.
+You are not allowed to carry/use GPS devices to track your traveled distance. To do this task, someone in your team needs to count his/her steps and calculate it.
+-- there's another forbidden device which I don't remember its name now.
 > TODO - complete it 
 
 ### My Experience
@@ -29,7 +29,7 @@ My first contest was in December of 2000. A company called "Enduro a pé" from V
 
 > TODO - complete the background.
 
-I had participated in these years of the following organizations:
+My timeline when I had participated trekking as a competition:
 * Enduro a Pé, 2000/2004 (ES/BRA)
 * Enduro de Aventura, 2003/2005 (ES/BRA)
 * Campeonato Brasileiro de Trekking 2004 (GUARAPARI/ES/BRA)
@@ -44,9 +44,7 @@ These were the Palm device models I had:
 * m130
 * Z1
 
-The first version was created to run in the m100, I bought two devices because I was concerned if they could survive in the outdoor for at least one day. However it was a good device: mono-color, back-light, beep-sounds, but it has only 2MB memory to install your apps and data and you have to manage the two AA batteries life to last all the contest that could stand for more than 6 hours. I could swap the batteries with new ones but its internal battery wasn't working anymore.
-
-GPS devices are forbidding in this sport...
+The first version of the app was created to run in the m100, I bought two devices because I was concerned if they could survive in the outdoor for at least one day. However it was a good device with great features: mono-color, back-light (for night trekkings), beep-sounds, -- but it has only 2MB memory to install your apps and data, and you have to manage the two AA batteries life to last all the contest that could be more than 6 hours. I could swap the batteries with new ones but its internal battery wasn't working anymore, and it makes me loose all the device data.
 
 >TODO - complete palm devices handling memories
 
@@ -57,6 +55,12 @@ Now, I'm rewriting the code, from scratch, now using Oracle JDK 8.
 >TODO - Goals
 
 ## Progress Diary
+
+### 2018/Jul 23
+Project is on hold.
+
+### 2018/May 28
+Version 0.5.1 and 0.5.2 are ready featuring JQuery and AngularJS.
 
 ### 2018/May 23
 Version 0.5 is ready featuring HTML interface using javascript, css and ajax interacting with REST service of Jersey/Moxy. It's time to review what will come next! 👍
